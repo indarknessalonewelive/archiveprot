@@ -1,0 +1,61 @@
+\documentclass{scrartcl}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{About the Wiki}
+The wiki has a versioned structure. Each iteration, a new sensible hierachy of the articles is decided depending on experience gained in the previous iteration. I like for the first iteration the division into the disciplines of humanity (academic and applied). Relevant are probably only physics, maths, and quantitative finances at first.\\
+
+Concerning physics: it is desirable to eventually implement a hierachy system, where each article can belong to a branch of multiple trees, which include:
+\begin{itemize}
+    \item \textbf{Theories}. The basis of a theory is a set of axioms, which define physical entities (in an ontological sense) and relate them to mathematical entities. An example the concept Euclidean space modeled as the metric space $(\mathbb{R}^3, \Vert\cdot\Vert_2)$. Following the in this way established mathematical structure, new results can be derived and using the axioms of the theory, they can be translated back to properties of physical properties. A verifiable theory must further provide a way of measuring these properties. This often requires introducing physical constants, which must be determined experimentally.
+    
+    A possibility to sort theories is now given in \url{https://settheory.net/physics-theories}. It describes to different hierachies.
+    
+    Firstly, theory $A$ acts as an framework for a more specific theory $B$, if the set of axioms for $A$ is a subset of the set for $B$. On the one extreme rests the concept of spacetime and the principles of quantum mechanics.
+
+    Secondly, a theory can have a ``finite'' range of validity, expressed in its physical constants. A theory $A$ is then more fundamental than $B$ if the range of validity for $A$ contains the range for $B$, and if all physical constants of $B$ follow from theory $A$. In a certain limit of the constants, theory $A$ then reduces to theory $B$ exactly. Some theories, e.g. thermodynamics, even have an asymptotic validity.
+    
+    Note there can be different set of axioms for the same physical entities (e.g. axiomatic thermodynamics and thermodynamics derived from the thermodynamic limit of equilibrium statistical mechanics). The framework-hierachy must also no be transitive (e.g. classical statistical mechanics has as its framework an galilean spacetime, but thermodynamics make no reference of spacetime at all). The validity-hierachy should be totally ordered though.
+    \item \textbf{Branches}. This is the division into recognized fields of physics. See \url{https://www.aps.org/membership/units} and \url{https://en.wikipedia.org/wiki/Outline_of_physics#Branches_of_physics}.
+    \item \textbf{Phenomena/ fundamental concepts}. Some occurences in nature, or notions and ideas thereof that can e.g. be used as a guide to develop further theories.  To make this hierachy more clear, some examples are: phase transitions, symmetry, spontaneous symmetry breaking, chemical reactions, black holes, the concept of a field/ field theory.
+    \item \textbf{Methods}. Purely mathematical methods like perturbation theory or density functional theory.
+\end{itemize}
+Within theses tree-like hierachies I also want to implement a way of efficiently splitting mathematical content from history, experimental realizations and discussion/ interpretations of a theory. Lastly, there will also be a collection of meta-articles or concering the fundaments of physics. Some nice first ideas are listed below.
+\begin{itemize}
+    \item phyiscal reality of mathematical objects/ how and when to make the connection
+    \item the lifespan of a theory and the central role of the concept of measurement
+    \item the nature and essential components of a theory
+\end{itemize}
+For more inspiration: \url{https://ncatlab.org/nlab/show/HomePage}.
+
+\section{Version v0.1}
+For the alpha-version of the wiki, there will be no overarching system of hierachies beside a sorting into the basic disciplines and no systematic splitting of contents. There will be a Google-scholar-like system of searching for articles with some tag categories:
+\begin{itemize}
+    \item \textbf{Branch}. For physics: one of the the official APS divisions.
+    \item \textbf{Meta}. Literature type (book, lecture notes, review article, paper, dissertation), author or person.
+    \item \textbf{Concepts} If the article belongs to an overarching concept.
+\end{itemize}
+. The articles themselves can be of one of multiple types.\\
+
+\textbf{Literature-type}. Articles about things like books, lecture notes, papers. In the best case, an internal link to the files (pdf) is included. The article itself is basically the set of notes on the source. The first section (section zero) gives the most important information and may include a special ``abstract-citing'' environment which can be incorporated into the article search system.\\
+
+\textbf{Person-type}. Article about specific persons. Some examples for sections are:
+\begin{itemize}
+    \item \textbf{About}. General information.
+    \item \textbf{Works}. Collection of works seperated into topics.
+\end{itemize}
+
+\textbf{Concept-type} Articles about actual concepts/ theories. Some examples for section are:
+\begin{itemize}
+    \item \textbf{Idea}. The rough outline, the basic concept(s).  If there are multiple related, but distinct works on a single concept, this section is for explaining the connections between the works.
+    \item \textbf{History}. Historic development
+    \item \textbf{Foundations}. For theories of a more general/ fundamental nature: the set of axioms, definition of the physical entities.
+    \item \textbf{References}. Some good references with a small summmary why they are good.
+\end{itemize}
+
+
+\end{document}

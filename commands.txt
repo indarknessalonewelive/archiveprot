@@ -1,0 +1,11 @@
+# file management
+set source - 1 set_source_path
+add file name_abstr 1 add_file
+remove file - 1 remove_file
+edit file - 1 edit_file
+list files tnumber-inname-hasname l list_files
+rename file - 2 rename_file
+remove file - 1 remove_file
+select file - 1 select_file
+
+# file tag management
